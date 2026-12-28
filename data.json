@@ -305,6 +305,13 @@
    "value": "181 nghìn",
    "date": "Tuần kết thúc 19/12/2026",
    "text": "Kỳ trước 181 nghìn."
+  },
+  {
+   "id": "crude",
+   "title": "Tồn kho dầu thô Mỹ (EIA)",
+   "value": "423,3 triệu thùng",
+   "date": "Tuần kết thúc 18/12/2026",
+   "text": "TĂNG 0,8 triệu thùng so với tuần trước."
   }
  ],
  "errors": {
