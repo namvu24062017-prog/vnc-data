@@ -4,7 +4,8 @@ import {readFile,writeFile} from 'node:fs/promises';
 
 async function load(url){
  const r=await fetch(url,{signal:AbortSignal.timeout(30000),headers:{'User-Agent':'Mozilla/5.0'}});
- if(!r.ok)throw new Error('HTTP '+r.status);
+ // Ghi mã lỗi của EIA (không ghi địa chỉ vì có chứa khóa).
+ if(!r.ok){const code=((await r.text()).match(/API_KEY_[A-Z_]+/)||[])[0];throw new Error('HTTP '+r.status+(code?' '+code:'')+(url.includes('api.eia.gov')?' (API)':''))}
  return r.text();
 }
 const num=(v,d=2)=>v.toFixed(d).replace('.',',');
