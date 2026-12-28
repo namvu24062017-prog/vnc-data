@@ -1,0 +1,68 @@
+{
+ "wasdeDate": "10/12/2026",
+ "wasdeNext": "2027-01-12",
+ "wasde": [
+  {
+   "id": "w-corn",
+   "date": "Công bố 10/12/2026",
+   "title": "Ngô: tồn kho cuối vụ Mỹ 2026/27",
+   "value": "1.858 triệu giạ",
+   "text": "Tăng so với tháng 11 (1.758) do USDA hạ dự báo xuất khẩu. Tồn kho tăng thường bất lợi cho giá."
+  },
+  {
+   "id": "w-soy",
+   "date": "Công bố 10/12/2026",
+   "title": "Đậu tương: tồn kho cuối vụ Mỹ 2026/27",
+   "value": "300 triệu giạ",
+   "text": "Không đổi so với tháng 11."
+  },
+  {
+   "id": "w-wheat",
+   "date": "Công bố 10/12/2026",
+   "title": "Lúa mì: tồn kho cuối vụ Mỹ 2026/27",
+   "value": "748 triệu giạ",
+   "text": "Tăng nhẹ so với tháng 11 (743)."
+  },
+  {
+   "id": "w-world",
+   "date": "Công bố 10/12/2026",
+   "title": "Tồn kho cuối vụ thế giới",
+   "value": "Triệu tấn",
+   "text": "Ngô 281,36 (giảm 0,58). Lúa mì 282,94 (tăng 2,12). Đậu tương 124,06 (tăng 0,56)."
+  }
+ ],
+ "softs": [
+  {
+   "id": "coffee",
+   "date": "Công bố 16/12/2026",
+   "title": "Cà phê: tồn kho cuối vụ thế giới 2026/27",
+   "value": "25,4 triệu bao",
+   "text": "USDA. Tăng từ 22,3 triệu bao. Sản lượng dự báo kỷ lục 191,6 triệu bao.",
+   "url": "https://www.fas.usda.gov/report-release-announcement/coffee-world-markets-and-trade-1"
+  },
+  {
+   "id": "sugar",
+   "date": "Công bố tháng 11/2026",
+   "title": "Đường: tồn kho cuối vụ thế giới 2026/27",
+   "value": "39,8 triệu tấn",
+   "text": "USDA. Giảm 12%. Sản lượng 178,1 triệu tấn, giảm 5%.",
+   "url": "https://apps.fas.usda.gov/psdonline/circulars/sugar.pdf"
+  },
+  {
+   "id": "cotton",
+   "date": "Công bố 10/12/2026",
+   "title": "Bông: tồn kho cuối vụ Mỹ 2026/27",
+   "value": "3,0 triệu kiện",
+   "text": "WASDE. Giảm từ 3,7 triệu kiện. Tồn kho thế giới 67,72 triệu kiện (tháng trước 70,57).",
+   "url": "https://www.usda.gov/oce/commodity/wasde"
+  },
+  {
+   "id": "cocoa",
+   "date": "Công bố 30/11/2026",
+   "title": "Ca cao: cân đối cung cầu 2025/26",
+   "value": "Dư 550 nghìn tấn",
+   "text": "ICCO. Niên vụ trước dư 25 nghìn tấn. Sản lượng 5,382 triệu tấn, tăng 13,9%.",
+   "url": "https://www.icco.org/"
+  }
+ ]
+}
