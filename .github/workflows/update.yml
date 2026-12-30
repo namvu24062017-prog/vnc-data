@@ -19,5 +19,5 @@ jobs:
       - run: |
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
-          git add data.json
+          git add data.json news
           git diff --cached --quiet || (git commit -m "cap nhat so lieu" && git push)
