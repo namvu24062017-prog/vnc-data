@@ -1,0 +1,85 @@
+<meta property="og:title" content="How does EIA compare different types of energy? - U.S. Energy Information Administration (EIA)"><meta property="og:image" content="https://www.eia.gov/todayinenergy/images/2026.11.24/main.png?1798613389" /><span class="date">November 24, 2026</span><div class="tie-article" 
+ data-type="inbrief">
+													<div class="article-type">
+								In-brief analysis							</div>
+											<span class="date">November 24, 2026</span>
+										
+					<h1><a href="#">How does EIA compare different types of energy?</a></h1>
+					
+										
+
+
+
+
+
+
+
+
+
+
+
+
+<p data-type="inbrief">
+
+<img src="images/2026.11.24/main.svg" alt="Consumption in physical units conversion factors total fossil fuel consumption"> 
+
+<div class="source">
+<span>
+	<strong>Data source: </strong>U.S. Energy Information Administration, <a href="https://www.eia.gov/totalenergy/data/monthly/"><em>Monthly Energy Review</em></a>
+	<br>
+	<strong>Note: </strong>Btu=British thermal units
+	<br>
+</span></div>
+<hr>
+
+
+<p>To compare production and consumption across different resources, we convert to a common energy metric, <a href="https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php">British thermal units</a> (Btu), which typically measures the heat content of the fuels such as petroleum, natural gas, and coal that are burned for energy. For energy sources such as hydropower, wind, solar, and geothermal that aren’t combusted to create energy, we apply a constant conversion factor based on the heat content of electricity. </p>
+
+
+
+     
+
+<p>
+For combustible fuels, EIA uses <a href="https://www.eia.gov/totalenergy/conversion/factors/">thermal conversion factors</a> to convert the physical units into heat content values. Because these factors can change based on the specific characteristics of fuels being produced at different points in time, we update our conversion factors each year. 
+</p>
+
+<p>
+We publish heat content data for more than 30 petroleum products, 4 types of coal, and natural gas. Each fuel has a unique chemistry and heat content, and the heat content can vary based on the different types of fuel in the mix. For example, the heat content of <a href="https://www.eia.gov/tools/glossary/index.php?id=A#anthr">anthracite</a> coal is higher than the heat content of <a href="https://www.eia.gov/tools/glossary/index.php?id=lignite">lignite</a>. The aggregate heat content of coal generally varies based on the mix of the different types of coal produced and consumed.    
+</p>
+
+<p>The aggregate heat contents for petroleum consumption and production have declined in recent decades because of decreasing use of <a href="https://www.eia.gov/todayinenergy/detail.php?id=4250">residual fuel oil</a>, which has relatively high heat content, and increasing use of fuels with a lower heat content&mdash;such as motor gasoline, distillate fuel oil, and hydrocarbon gas liquids. </p>
+
+<p>Our heat content estimates for natural gas have fluctuated within a relatively narrow range because of highly consistent pipeline specifications. Methane, the primary component of natural gas, has a heat content of 1,010 Btu per cubic foot. Other gases such as ethane, biomass gases, synthetic gases, and supplemental gases, which may be left in the natural gas stream, have higher heat content values.</p>
+
+<p>Total coal thermal conversion factors depend on the relative mix of coal types consumed and produced that year. Anthracite and bituminous coals have higher heat contents than lignite and subbituminous coals. Subbituminous coal production and consumption have increased over time, bringing down coal’s aggregate heat contents.</p>
+
+<p>To measure how efficient a power plant is at converting the fuel into electricity, we use heat rates. While thermal conversion factors measure the heat content of a fuel, heat rates measure the efficiency of power plants to convert fuel into heat and then into electricity. The heat rate is the amount of energy used to generate one kilowatthour (kWh) of electricity. The lower the heat rate, the higher the efficiency of a power plant to convert fuel into electricity. </p>
+
+<img src="images/2026.11.24/chart2.svg" alt="Approximate heat rates for electricity net generation (2001-2025)"> 
+
+<div class="source">
+<span>
+	<strong>Data source: </strong>U.S. Energy Information Administration, <a href="https://www.eia.gov/totalenergy/data/monthly/"><em>Monthly Energy Review</em></a>
+	<br>
+</span></div>
+<hr>
+
+<p>Since 2001&mdash;the earliest year in our data&mdash;heat rates for electricity generation from coal and petroleum have risen slightly, while the heat rate for electricity generation from natural gas has gone down, due in part to more efficient combined-cycle plants coming online.</p>
+
+<p>Power plants using <a href="https://www.eia.gov/totalenergy/conversion/factors/">nuclear energy and noncombustible renewables</a>&mdash;such as hydro, wind, solar, and geothermal&mdash;generate electricity without burning fuel. For nuclear energy, EIA uses a measurement of the heat produced from nuclear fission in the reactor core.</p>
+
+<p>For noncombustible renewable energy, we use <a href="https://www.eia.gov/totalenergy/data/monthly/change/">the captured energy approach</a>. Captured energy is the energy available for consumption after converting a renewable resource into electricity, net of conversion losses. The captured energy approach uses the heat content of electricity, which is constant (3,412 Btu/kWh).</p>
+
+<p><strong>Principal contributor: </strong>Allen McFarland</p>
+
+
+
+
+
+
+										
+										<div class="do-not-print">
+						<p><strong>Tags: </strong>
+						<a href="index.php?tg=monthly">monthly</a>, <a href="index.php?tg= methods">methods</a>, <a href="index.php?tg= consumption/demand">consumption/demand</a>, <a href="index.php?tg= electricity">electricity</a>, <a href="index.php?tg= total energy">total energy</a>						  						</p>
+					</div>
+				</div>

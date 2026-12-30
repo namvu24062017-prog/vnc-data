@@ -1,0 +1,4 @@
+{
+ "https://www.eia.gov/todayinenergy/detail.php?id=": "HTTP 302",
+ "https://www.usda.gov/rss/latest-releases.xml": "HTTP 403"
+}
