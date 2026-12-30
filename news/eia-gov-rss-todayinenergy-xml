@@ -6,7 +6,7 @@
 		<link>http://www.eia.gov/todayinenergy</link>
 		<description>Short, timely articles with graphics on energy facts, issues, and trends.</description>
 		<language>en-us</language>
-		<lastBuildDate>Tue, 29 Dec 2026 09:00:00 EST</lastBuildDate>
+		<lastBuildDate>Wed, 30 Dec 2026 09:00:00 EST</lastBuildDate>
 		<webMaster>wmaster@eia.gov</webMaster>
 
 		<image>
@@ -15,6 +15,13 @@
 		<link>http://www.eia.gov/</link>
 		<description>U.S. Energy Information Administration</description>
 		</image>
+		
+		<item>
+		<title>Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil</title>
+		<link>https://www.eia.gov/todayinenergy/detail.php?id=68684</link>
+		<pubDate>Wed, 30 Dec 2026  09:00:00 EST</pubDate>
+		<description>Pipelines that move crude oil produced in Saudi Arabia, the United Arab Emirates (UAE), and Iraq while avoiding the Strait of Hormuz have served as vital outlets for transporting crude oil out of the Middle East since March 2026. Several pipelines move crude oil to the ports of Yanbu, Saudi Arabia; Fujairah, United Arab Emirates; and Ceyhan, T�rkiye. Shipments from these ports more than doubled from about 2.4 million barrels per day (b/d) in 2025 to an average of about 5.5 million b/d from March through November 2026, according to data from Vortexa. Several countries are expanding options to move petroleum out of the region while avoiding the Strait of Hormuz.</description>
+		</item>
 		
 		<item>
 		<title>U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026</title>
