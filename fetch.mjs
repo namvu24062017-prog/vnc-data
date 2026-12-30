@@ -55,13 +55,13 @@ out.results.sort((a,b)=>a.id.localeCompare(b.id));
 await writeFile('data.json',JSON.stringify(out,null,1)+'\n');
 console.log('events',out.calendar.length,'results',out.results.map(r=>r.id).join(','),'errors',JSON.stringify(out.errors));
 
-// Tin EIA và USDA (nội dung được đăng lại): hai nơi này từ chối máy chủ web, nên tải hộ ở đây vào thư mục news/.
+// Tin EIA (nội dung được đăng lại): EIA từ chối máy chủ web, nên tải hộ ở đây vào thư mục news/.
 const AGENT='VNCRadar/1.0 (+https://vncdautuhanghoa.com)';
-const FEEDS=['https://www.eia.gov/rss/todayinenergy.xml','https://www.eia.gov/rss/press_rss.xml','https://www.usda.gov/rss/latest-releases.xml'];
+const FEEDS=['https://www.eia.gov/rss/todayinenergy.xml','https://www.eia.gov/rss/press_rss.xml'];
 const slug=url=>url.replace(/^https:\/\/(www\.)?/,'').replace(/[^a-z0-9]+/gi,'-');
 async function page(url){const r=await fetch(url,{redirect:'manual',signal:AbortSignal.timeout(30000),headers:{'User-Agent':AGENT}});if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}
-function articleLink(raw){let u;try{u=new URL(raw)}catch{return null}
- if(u.hostname==='www.eia.gov'&&u.pathname==='/todayinenergy/detail.php')return u.origin+u.pathname+'?id='+u.searchParams.get('id');
+function articleLink(raw,base){let u;try{u=new URL(raw,base)}catch{return null}
+ if(u.hostname==='www.eia.gov'&&u.pathname==='/todayinenergy/detail.php'&&/^\d+$/.test(u.searchParams.get('id')||''))return u.origin+u.pathname+'?id='+u.searchParams.get('id');
  if(u.hostname==='www.eia.gov'&&/^\/pressroom\/releases\/press\d+\.php$/.test(u.pathname))return u.origin+u.pathname;
  if(u.hostname==='www.usda.gov'&&u.pathname.startsWith('/about-usda/news/press-releases/'))return u.origin+u.pathname;
  return null}
@@ -75,7 +75,7 @@ await mkdir('news',{recursive:true});
 const errors={};
 for(const feed of FEEDS){
  let xml;try{xml=await page(feed);if(!/<item[\s>]/i.test(xml))throw new Error('format');await writeFile('news/'+slug(feed),xml)}catch(e){errors[feed]=e.message;continue}
- const links=[...xml.matchAll(/<item[\s>][\s\S]*?<link>([\s\S]*?)<\/link>/gi)].map(m=>articleLink(m[1].replace(/<!\[CDATA\[|\]\]>/g,'').replace(/&amp;/g,'&').trim())).filter(Boolean).slice(0,15);
+ const links=[...xml.matchAll(/<item[\s>][\s\S]*?<link>([\s\S]*?)<\/link>/gi)].map(m=>articleLink(m[1].replace(/<!\[CDATA\[|\]\]>/g,'').replace(/&amp;/g,'&').trim(),feed)).filter(Boolean).slice(0,15);
  for(const url of links){const file='news/'+slug(url);try{await access(file);continue}catch{}
   try{await writeFile(file,trim(await page(url)))}catch(e){errors[url]=e.message}}
 }
