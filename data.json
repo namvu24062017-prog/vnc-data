@@ -303,9 +303,17 @@
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
+  },
+  {
+   "title": "President Trump Speaks",
+   "country": "USD",
+   "date": "2027-01-02T09:00:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": ""
   }
  ],
- "calendarAt": "2027-01-01T08:10:23.268Z",
+ "calendarAt": "2027-01-02T11:24:15.538Z",
  "results": [
   {
    "id": "claims",
